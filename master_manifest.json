@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 1,
-  "updatedAt": "2026-09-02",
+  "dataVersion": 3,
+  "updatedAt": "2026-12-08",
   "masterUrl": "chaos_master.json",
-  "sha256": "36fc969b9683d4467ceb535abf9736bd4e9971331e3f061597cc95ca35f799e6"
+  "sha256": "bd457570e27b302dbe101f9a388dcb1d3080a5481d50cf36b0d5da2c9eedf649"
 }
