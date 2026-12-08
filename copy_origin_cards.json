@@ -1,0 +1,351 @@
+{
+ "talent": "TALENT_ORIGIN（唯一）",
+ "source": "data-analysis/extracted_full/db/card(*)@card.json の talent フィールド＋ text/ja で名前解決",
+ "note": "コピー助言での一律除外リスト（ユーザー決定 2026-12-08）。decision_rules の「コピー優先」に 一致するカードでも例外にせず除外する （copy_advice.py 参照）。",
+ "raw_rows_with_origin": 273,
+ "count": 57,
+ "cards": [
+  {
+   "name": "キルケンの使徒",
+   "card_id": "c_30134_uni4",
+   "talents": "[TALENT_ORIGIN,TALENT_INNATE]",
+   "master_known": true
+  },
+  {
+   "name": "キルケンの啓示",
+   "card_id": "card_assualt_00001",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": false
+  },
+  {
+   "name": "セクレドの鼓動",
+   "card_id": "card_assualt_00003",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST]",
+   "master_known": false
+  },
+  {
+   "name": "タイムパラドックス",
+   "card_id": "c_30097_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "ディアロスの宣言",
+   "card_id": "card_assualt_00002",
+   "talents": "[TALENT_ORIGIN,TALENT_UNPLAYABLE,TALENT_RETAIN]",
+   "master_known": false
+  },
+  {
+   "name": "ニヒルムの共鳴",
+   "card_id": "card_assualt_00004",
+   "talents": "[TALENT_ORIGIN,TALENT_UNPLAYABLE,TALENT_ETHEREAL]",
+   "master_known": false
+  },
+  {
+   "name": "ビッグゲームレンジャー",
+   "card_id": "c_30113_uni3",
+   "talents": "[TALENT_ORIGIN,TALENT_LEAD]",
+   "master_known": true
+  },
+  {
+   "name": "フォトタイム",
+   "card_id": "c_1069_uni4",
+   "talents": "[TALENT_ORIGIN,TALENT_RETAIN]",
+   "master_known": true
+  },
+  {
+   "name": "ブルームチャージ",
+   "card_id": "c_30138_srt4",
+   "talents": "[TALENT_ORIGIN,TALENT_OPENING]",
+   "master_known": true
+  },
+  {
+   "name": "ペルソナ",
+   "card_id": "card_ds03_eid_00001",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": false
+  },
+  {
+   "name": "ボルテックスアロー",
+   "card_id": "c_30113_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "ミュージックスタート",
+   "card_id": "c_1069_srt4",
+   "talents": "[TALENT_ORIGIN,TALENT_OPENING]",
+   "master_known": true
+  },
+  {
+   "name": "ワイルドフラワー",
+   "card_id": "c_30138_uni3",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "万事屋のやり方",
+   "card_id": "c_1043_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": false
+  },
+  {
+   "name": "事象の地平線",
+   "card_id": "c_30084_uni4",
+   "talents": "[TALENT_ORIGIN,TALENT_UNIQUE_TIPERA_3]",
+   "master_known": true
+  },
+  {
+   "name": "共鳴する暗闇",
+   "card_id": "c_1056_uni1",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "共鳴する炎",
+   "card_id": "c_30136_uni3",
+   "talents": "[TALENT_ORIGIN,TALENT_INNATE]",
+   "master_known": true
+  },
+  {
+   "name": "処断の執行",
+   "card_id": "c_30117_uni4_lbk_mut1",
+   "talents": "[TALENT_ORIGIN,TALENT_UNIQUE_OLGA_30]",
+   "master_known": false
+  },
+  {
+   "name": "処断の宣告",
+   "card_id": "c_30117_uni4",
+   "talents": "[TALENT_ORIGIN,TALENT_UNIQUE_OLGA_30]",
+   "master_known": true
+  },
+  {
+   "name": "変異：内面の覚醒",
+   "card_id": "card_ds03_assault_00006",
+   "talents": "[TALENT_INNATE,TALENT_ORIGIN]",
+   "master_known": false
+  },
+  {
+   "name": "完全な食事",
+   "card_id": "c_1052_uni4",
+   "talents": "[TALENT_RETAIN,TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "対生成",
+   "card_id": "c_30084_uni3",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "必殺弾",
+   "card_id": "c_1004_uni4",
+   "talents": "[TALENT_UNPLAYABLE,TALENT_ORIGIN,TALENT_BULLET]",
+   "master_known": true
+  },
+  {
+   "name": "明滅の剣",
+   "card_id": "c_30134_srt4",
+   "talents": "[TALENT_LIGHT_DARK,TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "月影+",
+   "card_id": "c_1060_uni4_lbk_mut",
+   "talents": "[TALENT_ORIGIN,TALENT_BIND_3_5_1060,TALENT_RETAIN]",
+   "master_known": false
+  },
+  {
+   "name": "極光凝縮",
+   "card_id": "c_30093_uni4",
+   "talents": "[TALENT_UNPLAYABLE,TALENT_ORIGIN,TALENT_CONNECT,TALENT_RECALL_3]",
+   "master_known": true
+  },
+  {
+   "name": "極光解放",
+   "card_id": "c_30093_uni4_lbk_mut1",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": false
+  },
+  {
+   "name": "欲望の発現：所有",
+   "card_id": "card_ds04_des_30061",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST]",
+   "master_known": false
+  },
+  {
+   "name": "欲望の発現：探求",
+   "card_id": "card_ds04_des_10061",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST]",
+   "master_known": false
+  },
+  {
+   "name": "欲望の発現：生存",
+   "card_id": "card_ds04_des_40061",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST]",
+   "master_known": false
+  },
+  {
+   "name": "欲望の発現：統制",
+   "card_id": "card_ds04_des_20061",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST]",
+   "master_known": false
+  },
+  {
+   "name": "氷の刃",
+   "card_id": "c_1057_uni3",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "氾濫",
+   "card_id": "c_1039_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "火竜の宝石",
+   "card_id": "c_1027_srt4",
+   "talents": "[TALENT_ORIGIN,TALENT_INNATE]",
+   "master_known": true
+  },
+  {
+   "name": "炎の残影",
+   "card_id": "c_30136_uni4",
+   "talents": "[TALENT_ORIGIN,TALENT_RETAIN]",
+   "master_known": true
+  },
+  {
+   "name": "炎舞舞曲",
+   "card_id": "c_30048_uni4",
+   "talents": "[TALENT_EXHAUST,TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "爆撃準備",
+   "card_id": "c_1033_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "片鱗：明",
+   "card_id": "c_30134_srt4_mut1",
+   "talents": "[TALENT_LIGHT,TALENT_ORIGIN,TALENT_RETAIN]",
+   "master_known": false
+  },
+  {
+   "name": "片鱗：暗",
+   "card_id": "c_30134_srt4_mut2",
+   "talents": "[TALENT_DARK,TALENT_ORIGIN,TALENT_RETAIN]",
+   "master_known": false
+  },
+  {
+   "name": "狙撃手の領域",
+   "card_id": "c_1005_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "発射準備",
+   "card_id": "c_1033_srt4",
+   "talents": "[TALENT_ORIGIN,TALENT_INNATE]",
+   "master_known": true
+  },
+  {
+   "name": "破砕",
+   "card_id": "c_30047_srt4",
+   "talents": "[TALENT_ORIGIN,TALENT_INNATE,TALENT_EXHAUST,TALENT_ETHEREAL]",
+   "master_known": true
+  },
+  {
+   "name": "破砕Lv.1",
+   "card_id": "c_30047_srt4_mut",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST,TALENT_ETHEREAL]",
+   "master_known": false
+  },
+  {
+   "name": "破砕Lv.2",
+   "card_id": "c_30047_srt4_mut2",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST,TALENT_ETHEREAL]",
+   "master_known": false
+  },
+  {
+   "name": "破砕Lv.3",
+   "card_id": "c_30047_srt4_mut3",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST,TALENT_RETAIN]",
+   "master_known": false
+  },
+  {
+   "name": "秘密の庭園",
+   "card_id": "c_1055_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "童話の中のお友だち",
+   "card_id": "c_1055_uni2",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "終わりなき渇望",
+   "card_id": "c_30117_uni3",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "苦行",
+   "card_id": "card_assualt_pn_00001",
+   "talents": "[TALENT_IRREMOVABLE,TALENT_UNPLAYABLE,TALENT_ORIGIN,TALENT_ETHEREAL]",
+   "master_known": false
+  },
+  {
+   "name": "虚妄の誓約",
+   "card_id": "c_1064_uni3",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "観察遊戯",
+   "card_id": "c_30115_uni1",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "解体の美学",
+   "card_id": "c_30115_uni4",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "記録者",
+   "card_id": "c_30097_srt4",
+   "talents": "[TALENT_ORIGIN,TALENT_OPENING]",
+   "master_known": true
+  },
+  {
+   "name": "退魔の形勢",
+   "card_id": "c_30048_srt4",
+   "talents": "[TALENT_INNATE,TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "逆転の刃",
+   "card_id": "c_30047_uni3",
+   "talents": "[TALENT_ORIGIN]",
+   "master_known": true
+  },
+  {
+   "name": "開花：本能の共鳴",
+   "card_id": "card_ds04_assault_00008",
+   "talents": "[TALENT_ORIGIN,TALENT_EXHAUST]",
+   "master_known": false
+  },
+  {
+   "name": "黄昏の結束",
+   "card_id": "c_1060_uni2",
+   "talents": "[TALENT_INNATE,TALENT_ORIGIN]",
+   "master_known": true
+  }
+ ]
+}

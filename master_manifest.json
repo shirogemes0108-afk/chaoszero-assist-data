@@ -1,7 +1,51 @@
 {
-  "schemaVersion": 1,
-  "dataVersion": 3,
-  "updatedAt": "2026-12-08",
+  "schemaVersion": 2,
+  "dataVersion": 4,
+  "updatedAt": "2026-12-09",
   "masterUrl": "chaos_master.json",
-  "sha256": "bd457570e27b302dbe101f9a388dcb1d3080a5481d50cf36b0d5da2c9eedf649"
+  "sha256": "bd457570e27b302dbe101f9a388dcb1d3080a5481d50cf36b0d5da2c9eedf649",
+  "files": [
+    {
+      "name": "chaos_master.json",
+      "url": "chaos_master.json",
+      "sha256": "bd457570e27b302dbe101f9a388dcb1d3080a5481d50cf36b0d5da2c9eedf649",
+      "size": 69608
+    },
+    {
+      "name": "chaos_enemies.json",
+      "url": "chaos_enemies.json",
+      "sha256": "37f416a0550e8429c1fa451e3559db9c3a5da30360e54e34b15c6a64100fb6d0",
+      "size": 112257
+    },
+    {
+      "name": "chaos_equipment.json",
+      "url": "chaos_equipment.json",
+      "sha256": "c5033fe80565e513dca644437e5e3e40050ec862b05da34453e404f7e3dae222",
+      "size": 121968
+    },
+    {
+      "name": "chaos_events.json",
+      "url": "chaos_events.json",
+      "sha256": "0f9185fb9ca9cb4f3aca5661277c8fab1fd6a9902a549eac80d2c8eaa7f84ae8",
+      "size": 1474905
+    },
+    {
+      "name": "copy_origin_cards.json",
+      "url": "copy_origin_cards.json",
+      "sha256": "1fe5e26ee23115264dd049a0c5d2aa2b3ac7fa655e2b8706a9893569ed45722c",
+      "size": 8665
+    },
+    {
+      "name": "dynamic_priority_rules.json",
+      "url": "dynamic_priority_rules.json",
+      "sha256": "c60f888daa592324ad145b0deba7e551a1ce0ce4f1e62228c38fa1cb3ba60945",
+      "size": 5213
+    },
+    {
+      "name": "event_rules.json",
+      "url": "event_rules.json",
+      "sha256": "c059b69d9998e8e2fb74685617824cd24be3e4d64130233b0dcce93888183116",
+      "size": 5887
+    }
+  ]
 }
