@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "dataVersion": 4,
+  "dataVersion": 5,
   "updatedAt": "2026-12-09",
   "masterUrl": "chaos_master.json",
   "sha256": "bd457570e27b302dbe101f9a388dcb1d3080a5481d50cf36b0d5da2c9eedf649",
@@ -46,6 +46,12 @@
       "url": "event_rules.json",
       "sha256": "c059b69d9998e8e2fb74685617824cd24be3e4d64130233b0dcce93888183116",
       "size": 5887
+    },
+    {
+      "name": "growth_data.json",
+      "url": "growth_data.json",
+      "sha256": "b446641df88d7dd2dd8a60dc19089ee5b523fb974f805511ca6081f2cec937f8",
+      "size": 6900
     }
   ]
 }
